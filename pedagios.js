@@ -1,6 +1,6 @@
-// Praças de pedágio do Brasil (OpenStreetMap, © colaboradores do OpenStreetMap, ODbL). Gerado em 2026-11-23.
+// Praças de pedágio do Brasil (OpenStreetMap, © colaboradores do OpenStreetMap, ODbL). Gerado em 2026-12-07.
 // [lat, lon, valor carro (R$), sentidos cobrados (graus), nome, c=cabine p=pórtico, conferido em]
-window.PEDAGIOS_DATA = '2026-11-23';
+window.PEDAGIOS_DATA = '2026-12-07';
 window.PEDAGIOS = [
 [-23.510198,-46.81727,4.20,[276],"Barueri - 2 (Ecovias Raposo Castello)","c","2026-03-30"],
 [-23.509639,-46.817177,4.20,[278],"Barueri - 1 (Ecovias Raposo Castello)","c","2026-03-30"],
@@ -730,6 +730,7 @@ window.PEDAGIOS = [
 [-20.040794,-54.412841,10.90,[25],"Jaraguari - 1 (Motiva Pantanal)","c","2026-08-06"],
 [-20.040759,-54.412928,10.90,[25],"Jaraguari - 1 (Motiva Pantanal)","c","2026-08-06"],
 [-20.040811,-54.412798,10.90,[25],"Jaraguari - 1 (Motiva Pantanal)","c","2026-08-06"],
+[-12.954082,-38.503141,null,[],"Pedágio","c",""],
 [-20.31361,-47.867558,16.30,[64,245],"Pedágio","c",""],
 [-29.819607,-51.361402,6.90,[277,97],"P4 - Montenegro (CCR ViaSul)","c","2023-07-13"],
 [-28.903466,-52.398597,6.90,[301,121],"P6 - Fontoura Xavier - Sentido (CCR ViaSul)","c","2023-06-21"],
@@ -945,6 +946,9 @@ window.PEDAGIOS = [
 [-23.055726,-47.146561,20.30,[224],"Indaiatuba - 2 (Via Colinas)","c","2025-07-10"],
 [-19.405049,-47.314732,14.50,[307],"PP02 - Perdizes (EPR Triângulo)","c","2026-10-22"],
 [-29.748657,-53.067564,5.40,[105],"Paraíso do Sul - 2 (Rota de Santa Maria)","c","2026-02-09"],
+[-12.954083,-38.503112,null,[],"Pedágio","c",""],
+[-12.954081,-38.503174,null,[],"Pedágio","c",""],
+[-12.954085,-38.503079,null,[],"Pedágio","c",""],
 [-21.254228,-46.950445,15.80,[6],"PP 04 - Monte Santo de Minas (EPR Vias do Café)","c","2026-07-26"],
 [-21.24633,-45.360195,15.80,[90],"Nepomuceno - P1 (EPR Vias do Café)","c","2026-07-26"],
 [-21.246453,-45.360191,15.80,[270],"Nepomuceno - P1 (EPR Vias do Café)","c","2025-08-11"],
@@ -1033,8 +1037,6 @@ window.PEDAGIOS = [
 [-23.479223,-46.530362,null,[238],"Pedágio free flow (CCR RioSP)","p",""],
 [-23.487494,-46.543419,null,[238],"Pedágio free flow (CCR RioSP)","p",""],
 [-23.487558,-46.543373,null,[238],"Pedágio free flow (CCR RioSP)","p",""],
-[-23.495863,-46.555866,2.67,[235],"Aricanduva (CCR RioSP)","p","2026-01-07"],
-[-23.49577,-46.555946,5.44,[54],"Aricanduva (CCR RioSP)","p","2026-01-07"],
 [-23.358976,-51.397212,null,[],"EPR Paraná","p",""],
 [-23.350769,-51.387344,null,[],"EPR Paraná","p",""],
 [-22.648283,-47.807208,8.30,[284],"São Pedro I - 2 (Eixo SP)","c","2026-06-13"],
